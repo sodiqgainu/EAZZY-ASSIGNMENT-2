@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+*,*::before, *::after {
+  box-sizing: border-box;
+ 
+}
+
+
+
+@font-face {
+  font-family: 'genBold';
+  src: url('/fonts/G-sans/GeneralSans-Bold.otf');
+}
+
+@font-face {
+  font-family: 'genReg';
+  src: url('/fonts/G-sans/GeneralSans-Regular.otf');
+}
+
+@font-face {
+  font-family: 'genLight';
+  src: url('/fonts/G-sans/GeneralSans-Light.otf');
+}
+
+@font-face {
+  font-family: 'genSemi';
+  src: url('/fonts/G-sans/GeneralSans-Semibold.otf');
+}
+
+.genBold{
+  font-family: 'genBold';
+}
+
+.animImg{
+   clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
+}
+
+.genReg{
+  font-family: 'genReg';
+}
+
+.genLight{
+  font-family: 'genLight';
+}
+
+.genSemi{
+  font-family: 'genSemi';
+}
+
+.maga-img{
+   clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
+}
+
+.span{
+   display: block;
+}
+
+.link{
+  transform: translateY(120px);
+}
+
+.clipNav{
+  clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
+}
+
+.splitDiv{
+  overflow: hidden;
+}
